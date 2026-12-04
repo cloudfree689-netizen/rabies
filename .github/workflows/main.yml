@@ -6,9 +6,9 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: |
-          unzip rabies2_cloud_studio.zip
-          sudo apt-get update && sudo apt-get install -y ffmpeg python3-numpy libnss3 libatk1.0-0 libatk-bridge2.0-0 libcups2 libdrm2 libxkbcommon0 libxcomposite1 libxdamage1 libxrandr2 libgbm1 libasound2
-          npm ci && npm approve-scripts esbuild && npm rebuild esbuild && bash render.sh
+          unzip -o rabies2_cloud_studio.zip
+          sudo apt-get update && sudo apt-get install -y ffmpeg python3-numpy libnss3 libatk1.0-0 libatk-bridge2.0-0 libcups2 libdrm2 libxkbcommon0 libxcomposite1 libxdamage1 libxrandr2 libgbm1 libasound2t64
+          npm install && npm rebuild esbuild && bash render.sh
       - uses: actions/upload-artifact@v4
         with:
           name: Beshenstvo_Shorts
